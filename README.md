@@ -500,3 +500,7 @@ Up to [version 3](https://github.com/Ircama/PT-P300BT/tree/1cb4c7ad138caa821b44a
 ## Acknowledgments
 
 [stecman](https://gist.github.com/stecman) and his [Gist](https://gist.github.com/stecman/ee1fd9a8b1b6f0fdd170ee87ba2ddafd).
+
+## License
+
+Released under the [European Union Public License 1.2 (EUPL-1.2)](LICENSE).
